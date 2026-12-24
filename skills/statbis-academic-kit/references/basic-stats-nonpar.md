@@ -1,69 +1,78 @@
-# Peluang Terapan, Pengantar Statistika Bisnis (PSB), & Statistika Non-Parametrik
+# Peluang Terapan (`VS231101`), PSB (`VS231207`), & Non-Parametrik (`VS231422`)
 
-Referensi mata kuliah fondasi statistika inferensia parametrik dan non-parametrik Program Studi D4 Statistika Bisnis ITS (**Peluang Terapan**, **Pengantar Statistika Bisnis / PSB**, dan **Statistika Non-Parametrik / NonPar**).
+Selaras penuh dengan RPS resmi D4 Statistika Bisnis ITS: **Peluang Terapan (`VS231101`, Sem 1, T=3 P=1)**, **Pengantar Statistika Bisnis (`VS231207`, Sem 2, T=3 P=1)** (*Walpole 9th ed., Montgomery & Runger 7th ed., Ross 6th ed.*), dan **Statistika Non-Parametrik (`VS231422`, Sem 4, T=2 P=1)** (*Daniel, Siegel, Conover, Modul Praktikum Susilaningrum & Salamah*).
 
 ---
 
-## Bagian A — Peluang Terapan & Pengantar Statistika Bisnis (`PSB`)
+## Bagian A — Peluang Terapan (`VS231101`)
 
-### 1. Eksplorasi & Statistika Deskriptif Lengkap
-- **Ukuran Pemusatan & Lokasi:** Mean, Median, Modus, Kuartil ($Q_1, Q_2, Q_3$), Persentil.
-- **Ukuran Penyebaran & Bentuk Distribusi:** Varians ($s^2$), Simpangan Baku ($s$), Rentang, IQR ($Q_3 - Q_1$), Koefisien Variasi (CV), *Skewness*, dan *Kurtosis*.
-- **Visualisasi Wajib Sesuai Skala Data:**
-  - *Numerik:* Histogram (+ kurva normal), Boxplot (identifikasi pencilan di luar $Q_1 - 1.5\,\text{IQR}$ dan $Q_3 + 1.5\,\text{IQR}$), Dotplot/Stem-and-Leaf, Scatter Plot (hubungan 2 variabel numerik).
-  - *Kategori:* Bar Chart, Pie/Donut Chart (maksimal 5 kategori), Tabel Kontingensi & Clustered Bar Chart.
-- **Interpretasi:** Jangan hanya menempel tabel deskriptif; jelaskan kecenderungan sebaran (simetris vs *right/left-skewed*), keberadaan outlier, dan konteks bisnisnya.
+### 1. Terminologi & Statistika Deskriptif Lengkap
+- Bedakan tegas: **Populasi vs Sampel**, **Parameter vs Statistik**, jenis data (sumber, sifat diskrit/kontinu, waktu pengumpulan), dan **4 Skala Pengukuran** (*Nominal, Ordinal, Interval, Rasio*).
+- **Ukuran Pemusatan & Lokasi:** Mean, Median, Modus, Kuartil ($Q_1, Q_2, Q_3$), Desil, Persentil.
+- **Ukuran Penyebaran & Visualisasi:** Rentang, IQR, Varians ($s^2$), Standar Deviasi ($s$), CV, *Skewness/Kurtosis*; tabel frekuensi, Histogram, Boxplot (deteksi pencilan $Q_1 - 1.5\,\text{IQR}$ / $Q_3 + 1.5\,\text{IQR}$), Bar Chart, dan Scatter Plot + interpretasi substantif.
 
-### 2. Peluang & Distribusi Peluang
-- **Aturan Peluang:** Ruang sampel, permutasi/kombinasi, peluang bersyarat $P(A|B)$, independensi kejadian, dan **Teorema Bayes**.
-- **Distribusi Diskrit:** Seragam Diskrit, Bernoulli, **Binomial** ($n, p$), **Poisson** ($\lambda$, pendekatan Binomial bila $n$ besar & $p$ kecil), Hipergeometrik (sampling tanpa pengembalian), Geometrik / Binomial Negatif.
-- **Distribusi Kontinu:** Seragam Kontinu, **Normal** ($N(\mu, \sigma^2)$ & standarisasi $Z$), **Eksponensial** (waktu tunggu), serta distribusi penarikan sampel ($t$-Student, $\chi^2$, dan $F$).
-- **Teorema Limit Pusat (CLT):** Jelaskan syarat pendekatan normal untuk distribusi rata-rata sampel $\bar{X} \sim N(\mu, \sigma^2/n)$ saat $n \ge 30$.
+### 2. Konsep Peluang & Variabel Random
+- **Ruang Sampel & Peluang:** Permutasi, kombinasi, peluang kejadian majemuk, kejadian independen, peluang bersyarat $P(A|B)$, hukum peluang total, dan **Teorema Bayes**.
+- **Variabel Random (Diskrit, Kontinu, & Joint):** Fungsi massa/kepadatan peluang ($p(x), f(x)$), fungsi distribusi kumulatif ($F(x)$), **Distribusi Peluang Bersama (*Joint Probability*)**, marginal & bersyarat, serta harapan matematis: **Ekspektasi $E(X)$, Varians $\text{Var}(X)$, Kovarians $\text{Cov}(X,Y)$, dan Korelasi $\rho_{XY}$**.
 
-### 3. Estimasi (Selang Kepercayaan) & Uji Hipotesis Parametrik
-Selalu terapkan **6 komponen wajib uji hipotesis ITS** ($H_0/H_1$, $\alpha$, statistik uji, daerah kritis/$p$-value, keputusan, interpretasi substantif):
-- **1 Populasi:**
-  - Rata-rata: **Uji $Z$** ($\sigma$ diketahui atau $n \ge 30$) vs **Uji $t$** ($\sigma$ tidak diketahui, cek normalitas data).
-  - Proporsi: **Uji $Z$ Proporsi** (cek syarat $np_0 \ge 5$ dan $n(1-p_0) \ge 5$).
-  - Varians: **Uji $\chi^2$ Varians**.
+### 3. Distribusi Peluang Diskrit & Kontinu
+- **Distribusi Diskrit (Wajib Kuasai Semua Sesuai RPS):** Seragam Diskrit, **Bernoulli**, **Binomial**, **Geometrik**, **Binomial Negatif**, **Multinomial**, **Poisson**, dan **Hipergeometrik** — pastikan identifikasi ciri percobaan sebelum memilih distribusi!
+- **Distribusi Kontinu (Wajib Kuasai Semua Sesuai RPS):** Seragam Kontinu, **Normal** ($N(\mu, \sigma^2)$ & standarisasi $Z$), **Gamma**, **Eksponensial**, serta distribusi sampling (**Chi-Square $\chi^2$, $t$-Student, dan $F$**).
+
+---
+
+## Bagian B — Pengantar Statistika Bisnis (`VS231207` / `PSB`)
+
+### 1. Distribusi Sampling & Estimasi Parameter (1 & 2 Populasi)
+- **Distribusi Sampling:** Distribusi $\bar{X}$ (Teorema Limit Pusat saat $n \ge 30$), distribusi $t$, $\chi^2$, dan $F$.
+- **Selang Kepercayaan (*Confidence Interval*):** Taksiran titik & interval $(1-\alpha)100\%$ untuk:
+  - Rata-rata 1 populasi & selisih rata-rata 2 populasi (independen varians sama/beda & berpasangan).
+  - Varians 1 populasi ($\chi^2$) & rasio 2 varians ($F$).
+  - Proporsi 1 populasi & selisih 2 proporsi ($Z$).
+
+### 2. Pengujian Hipotesis Parametrik (1, 2, & $>2$ Populasi) + Regresi Awal
+Selalu gunakan **6 komponen wajib uji hipotesis ITS** ($H_0/H_1$, $\alpha$, statistik uji, daerah kritis/$p$-value, keputusan, interpretasi bisnis):
+- **1 Populasi:** Uji rata-rata ($Z$ vs $t$), uji varians ($\chi^2$), uji proporsi ($Z$).
 - **2 Populasi:**
-  - **2 Sampel Independen:** Awali dengan **Uji Kesamaan Varians ($F$-test / Levene)** terlebih dahulu untuk menentukan apakah memakai *Pooled $t$-test* (varians sama) atau *Welch's $t$-test* (varians berbeda).
-  - **2 Sampel Berpasangan (*Paired $t$-test*):** Analisis selisih $d_i = x_{1i} - x_{2i}$ (kasus *before–after* / perlakuan pada subjek sama), cek normalitas pada $d_i$.
-  - **2 Proporsi:** Uji $Z$ selisih dua proporsi.
-- **Cek Normalitas Sebelum Uji Parametrik:** Gunakan **Anderson-Darling** (standar Minitab), **Shapiro-Wilk** ($n < 50$), atau **Kolmogorov-Smirnov** + Probability Plot. Jika asumsi normalitas dilanggar dan $n$ kecil, arahkan ke **Statistika Non-Parametrik**.
-- *Tooling:* Minitab (`.mpx`), R (`stats::t.test`, `prop.test`, `var.test`, `nortest::ad.test`), Python (`scipy.stats`), Excel.
+  - Uji kesamaan varians ($F$-test / Levene) **terlebih dahulu** sebelum memilih *Pooled $t$-test* vs *Welch's $t$-test* pada 2 sampel independen.
+  - **2 Sampel Berpasangan (*Paired $t$-test*):** Analisis selisih $d_i = x_{1i} - x_{2i}$ (cek normalitas $d_i$).
+  - Uji kesamaan 2 proporsi ($Z$).
+- **$>2$ Populasi (One-Way ANOVA):** Susun tabel ANOVA lengkap (SK, DB, JK, KT, $F$, $p$-value) untuk menguji kesamaan rata-rata $k$ populasi.
+- **Hubungan 2 Variabel:** Analisis **Korelasi Pearson ($r$)** dan **Regresi Linear Sederhana** (estimasi OLS, uji signifikansi parameter, dan kebaikan model $R^2$).
+- *Tooling:* Minitab (`.mpx`), R (`t.test`, `prop.test`, `var.test`, `aov`, `lm`, `nortest::ad.test`), Python (`scipy.stats`), Excel.
 
 ---
 
-## Bagian B — Statistika Non-Parametrik (`NonPar`)
+## Bagian C — Statistika Non-Parametrik (`VS231422` / `NonPar`)
 
-Gunakan metode non-parametrik saat data berskala **Nominal/Ordinal**, ukuran sampel kecil, atau asumsi normalitas/homogenitas uji parametrik tidak terpenuhi.
+Gunakan metode non-parametrik bila skala data Nominal/Ordinal, sampel kecil, atau asumsi normalitas/homogenitas uji parametrik dilanggar.
 
-### 1. Uji 1 Sampel & Keselarasan Distribusi (*Goodness-of-Fit*)
-- **Uji Binomial:** Menguji proporsi 2 kategori pada sampel kecil (exact probability).
-- **Uji Runs (*Wald-Wolfowitz*):** Menguji keacakan (*randomness*) urutan observasi biner atau di atas/bawah median.
-- **Uji Chi-Square Goodness-of-Fit:** Menguji kesesuaian frekuensi amatan ($O_i$) terhadap frekuensi harapan ($E_i$) suatu distribusi kategori/diskrit (syarat: tidak lebih dari 20% sel memiliki $E_i < 5$ dan tidak ada $E_i < 1$; lakukan penggabungan kategori bila dilanggar).
-- **Uji Kolmogorov-Smirnov (KS) 1 Sampel / Lilliefors:** Menguji keselarasan distribusi kontinu empiris $F_n(x)$ terhadap distribusi teoritis $F_0(x)$ via jarak maksimum $D = \sup |F_n(x) - F_0(x)|$.
+### 1. Uji 1 Sampel (Keacakan & Parameter Lokasi)
+- **Uji Runs (*Wald-Wolfowitz*):** Menguji keacakan sebaran/urutan data sampel.
+- **Uji Parameter Lokasi (Median):** **Uji Tanda (*Sign Test*)** dan **Uji Wilcoxon Signed-Rank** 1 sampel.
+- **Uji Proporsi:** **Uji Binomial** (*exact probability*).
 
-### 2. Tabel Kontingensi & Uji Asosiasi Kategori
-- **Uji Chi-Square Independensi & Homogenitas:** Tabel kontingensi $r \times c$; tampilkan tabel frekuensi amatan vs harapan ($E_{ij} = \frac{R_i C_j}{N}$).
-- **Fisher's Exact Test:** Wajib digunakan untuk tabel $2 \times 2$ jika terdapat sel dengan $E_{ij} < 5$.
-- **Ukuran Kekuatan Asosiasi:** Lengkapi dengan Koefisien Kontingensi $C$, Phi ($\phi$ untuk $2 \times 2$), atau **Cramér's $V$** agar pembaca tahu seberapa kuat hubungannya.
+### 2. Uji 2 Sampel (Independen & Dependen) & Tabel Kontingensi
+- **2 Sampel Independen:**
+  - Lokasi (median): **Uji Median** & **Uji Mann-Whitney U** (*Wilcoxon Rank-Sum*).
+  - Keidentikan distribusi asal: **Uji Runs Wald-Wolfowitz 2 Sampel**.
+  - Perbedaan 2 proporsi (tabel $2 \times 2$, terutama bila $E_{ij} < 5$): **Uji Eksak Fisher (*Fisher's Exact Test*)**.
+- **2 Sampel Dependen (Berpasangan):**
+  - Lokasi: **Uji Tanda** & **Uji Wilcoxon Signed-Rank** berpasangan.
+  - Proporsi biner berpasangan: **Uji McNemar**.
+- **Uji Chi-Square Independensi & Homogenitas:** Tabel kontingensi $r \times c$ (tampilkan $O_{ij}$ vs $E_{ij}$; cek syarat sel $E_{ij} < 5$ maksimal 20%, gabung kategori bila perlu) + ukuran kekuatan asosiasi (Koefisien Kontingensi $C$, $\phi$, atau **Cramér's $V$**).
 
-### 3. Uji 2 Sampel & $k$ Sampel Independen
-- **2 Sampel Independen — Mann-Whitney U (Wilcoxon Rank-Sum):** Alternatif non-parametrik *independent $t$-test*. Laporkan median tiap grup, jumlah peringkat, statistik $U/W$, koreksi *ties* (angka kembar), dan $p$-value.
-- **$k$ Sampel Independen ($k \ge 3$) — Kruskal-Wallis ($H$):** Alternatif non-parametrik One-Way ANOVA.
-  - Jika $H_0$ ditolak ($p < \alpha$), **wajib lanjutkan dengan uji post-hoc** (**Dunn's Test** atau pairwise Mann-Whitney terkoreksi Bonferroni/Holm) untuk mengetahui pasangan grup mana yang berbeda signifikan.
+### 3. Uji $k$ Sampel ($k \ge 3$ — Independen & Dependen)
+- **$k$ Sampel Independen (Analogi RAL):**
+  - **Uji Kruskal-Wallis ($H$)** — jika $H_0$ ditolak, **wajib lanjutkan dengan Uji Perbandingan Berganda** (*Dunn's Test* / pairwise Mann-Whitney terkoreksi Bonferroni).
+  - **Uji Jonckheere-Terpstra:** Khusus saat alternatif memiliki arah terurut (*ordered alternatives*: $\theta_1 \le \theta_2 \le \dots \le \theta_k$).
+- **$k$ Sampel Dependen (Analogi RBAL / BIBD):**
+  - **Uji Friedman** (RBAL) + **Uji Perbandingan Berganda** (Nemenyi/Conover) bila signifikan.
+  - **Uji Page:** Khusus RBAL dengan alternatif terurut (*ordered treatments*).
+  - **Uji Durbin:** Khusus **Rancangan Blok Acak Tak Lengkap (BIBD)** non-parametrik!
+  - **Uji Cochran's $Q$:** Khusus RBAL dengan respon **data biner** ($0/1$).
 
-### 4. Uji 2 Sampel & $k$ Sampel Dependen (Berpasangan / Blok)
-- **2 Sampel Dependen:**
-  - **Sign Test (Uji Tanda):** Hanya melihat arah tanda ($+$/$-$) selisih (mengabaikan selisih nol).
-  - **Wilcoxon Signed-Rank Test:** Lebih kuat dari Sign Test karena memperhitungkan besar peringkat selisih $|d_i|$; alternatif non-parametrik *paired $t$-test*.
-  - **McNemar Test:** Untuk data biner berpasangan (*before–after* skala nominal, mis. setuju/tidak setuju sebelum vs sesudah kampanye).
-- **$k$ Sampel Dependen ($k \ge 3$):**
-  - **Friedman Test:** Alternatif non-parametrik RAK / Repeated Measures ANOVA untuk data ordinal/numerik tak-normal. Jika $H_0$ ditolak, lanjutkan dengan **post-hoc Nemenyi / Conover / pairwise Wilcoxon terkoreksi Bonferroni**.
-  - **Cochran's $Q$ Test:** Untuk $k \ge 3$ perlakuan berpasangan dengan respon biner ($0/1$).
-
-### 5. Korelasi Peringkat (*Rank Correlation*)
-- **Spearman's Rank Correlation ($\rho$)** dan **Kendall's Tau ($\tau_b$ / $\tau_c$):** Untuk mengukur kekuatan & arah hubungan monotonik dua variabel ordinal atau numerik tak-normal; selalu sertakan uji signifikansi korelasi dan interpretasi arah serta kekuatannya.
-- *Tooling:* Minitab (`.mpx`), SPSS (`.sav`), R (`wilcox.test`, `kruskal.test`, `friedman.test`, `FSA::dunnTest`, `DescTools`, `cor.test(..., method="spearman")`), Python (`scipy.stats`, `scikit-posthocs`).
+### 4. Uji Keselarasan Distribusi (*Goodness-of-Fit*) & Korelasi Peringkat
+- **Goodness-of-Fit:** **Uji Chi-Square** (Uniform, Normal, Binomial, Poisson), **Kolmogorov-Smirnov (KS)**, dan **Uji Lilliefors** (khusus uji normalitas saat $\mu, \sigma$ ditaksir dari sampel).
+- **Uji Asosiasi / Korelasi Peringkat:** **Korelasi Rank Spearman ($\rho$)** dan **Korelasi Tau Kendall ($\tau$)** lengkap dengan uji signifikansi dan interpretasi arah serta kekuatan hubungan.
+- *Tooling:* Minitab (`.mpx` — standar praktikum RPS), SPSS (`.sav`), R (`wilcox.test`, `kruskal.test`, `friedman.test`, `FSA::dunnTest`, `DescTools::JonckheereTerpstraTest`, `PMCMRplus`), Python (`scipy.stats`, `scikit-posthocs`).

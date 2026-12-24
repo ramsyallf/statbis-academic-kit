@@ -20,7 +20,12 @@ Repository ini dirancang agar mahasiswa D4 Statistika Bisnis ITS dapat memasang 
 
 | Modul | File Referensi | Cakupan Mata Kuliah / Topik |
 | :--- | :--- | :--- |
-| **Fondasi Statistika (Sem 1–5)** | `references/foundations-sem1-to-5.md` | PSB, Peluang, NonPar, RanCob, TPS/Sampling, MetReg, PDK/Logistik, Multivar, Peramalan (ARIMA/ES), PKS/Peta Kendali, MatKeu/Manajemen Porto, TPP/Rantai Pasok/Statof |
+| **Peluang, PSB & Non-Parametrik** | `references/basic-stats-nonpar.md` | Deskriptif, Distribusi Peluang, Uji $Z/t/F$/Proporsi, Binomial, Runs, KS, Chi-Square, Fisher's Exact, Mann-Whitney, Kruskal-Wallis + Dunn, Wilcoxon, Friedman, Spearman/Kendall |
+| **RanCob & Sampling (`TPS`)** | `references/experimental-design-and-sampling.md` | RAL/CRD, RAK/RCBD, RBSL, Faktorial $2^k$, Fraksional $2^{k-p}$, ANOVA + IIDN + Tukey/BNT/Duncan; SRS, Stratified (Proporsional/Neyman/Optimum), Systematic, Cluster 1 & 2-Stage, FPC, Bound of Error |
+| **Regresi (`MetReg`) & Data Kategori (`PDK`)** | `references/regression-and-categorical.md` | OLS, Diagnostik IIDN, VIF, Cook's Distance, Stepwise/Best Subsets; Regresi Logistik Biner, Ordinal (Parallel Lines), Multinomial, Hosmer-Lemeshow, Odds Ratio, Evaluasi Multiclass |
+| **Multivariat & Peramalan Bisnis** | `references/multivariate-and-forecasting.md` | Normal Multivariat, Box's M, KMO/Bartlett, PCA, Factor Analysis, Cluster (Hierarki & K-Means), MANOVA, Diskriminan; Dekomposisi, SES/Holt/Holt-Winters, Box-Jenkins ARIMA/SARIMA, Ljung-Box, ARCH/GARCH |
+| **PKS, Produktivitas (`TPP`), PTSI & Rantai Pasok** | `references/industrial-quality-and-ops.md` | 7 QC Tools, Peta Kendali Variabel/Atribut, AnKapro ($C_p, C_{pk}, C_{pm}$ Non-Centering, Binomial/Poisson); OMAX, Work Sampling; EOQ/ROP, Aggregate Planning, MRP, KPI Supply Chain |
+| **Keuangan, MatKeu, Portofolio, Statof & Komstat/MBD** | `references/finance-portfolio-and-statof.md` | TVM, NPV/IRR, Obligasi, Forward/Futures, Options Binomial Tree; Markowitz, CAPM, APT; BPS (Demografi, IHK/Inflasi, TPT/TPAK, PDRB); R/Rmd, Excel VBA, ERD & SQL |
 | **Ekonometrika & Survival** | `references/econometrics-and-survival.md` | Dummy/Logit/Probit/Tobit, Koyck/Durbin/Almon, Panel (CEM/FEM/REM), Simultan (2SLS/3SLS), Spasial Anselin, Kaplan-Meier, Log-Rank, Parametrik, Cox PH, Recurrent Event, Competing Risks |
 | **ML, NLP & Proyek Analitik** | `references/ml-nlp-and-analytics.md` | Pre-processing teks, POS/NER, Analisis Sentimen, Markov, SVM/SVR, Tree/RF, ANN, Deep Learning (RNN/LSTM/CNN/DBN/DSN), CRISP-DM, Proposal–Pameran |
 | **Riset Sosial-Bisnis & Mutu** | `references/research-and-quality.md` | Kuesioner, Sampling, Validitas/Reliabilitas, 5R/Kaizen/Genba, ISO 9001:2015 (Klausa 4–10), SIPOC, SWOT, Manual Mutu/IK/Control Plan, Six Sigma DMAIC, Lean 7 Waste |
@@ -38,10 +43,15 @@ statbis-academic-kit/
     └── statbis-academic-kit/
         ├── SKILL.md
         └── references/
+            ├── basic-stats-nonpar.md
             ├── bi-infographic-and-excel.md
             ├── econometrics-and-survival.md
-            ├── foundations-sem1-to-5.md
+            ├── experimental-design-and-sampling.md
+            ├── finance-portfolio-and-statof.md
+            ├── industrial-quality-and-ops.md
             ├── ml-nlp-and-analytics.md
+            ├── multivariate-and-forecasting.md
+            ├── regression-and-categorical.md
             └── research-and-quality.md
 ```
 
@@ -86,9 +96,9 @@ Ikuti pilihan di layar untuk memasang skill secara **Global** (aktif di semua fo
 
 Jika kamu tidak memakai *coding agent* di laptop, kamu tetap bisa menggunakan skill ini langsung di browser:
 
-- **Google Gemini (Gem):** Buka **Gem Manager** → **New Gem** → *copy-paste* isi `skills/statbis-academic-kit/SKILL.md` ke kolom **Instructions** (ganti `<NAMA_LENGKAP>`, `<NRP>`, dan `<3_DIGIT_NRP>` dengan data dirimu) → unggah ke-5 file di folder `references/` ke bagian **Knowledge**.
-- **ChatGPT (Custom GPT / Projects):** Buat Custom GPT atau Project baru → masukkan isi `SKILL.md` ke **Instructions** → unggah ke-5 file `references/` ke **Knowledge / Project Files**.
-- **Claude Web (Projects):** Buat Project baru → masukkan isi `SKILL.md` ke **Project Instructions** → unggah ke-5 file `references/` ke **Project Knowledge**.
+- **Google Gemini (Gem):** Buka **Gem Manager** → **New Gem** → *copy-paste* isi `skills/statbis-academic-kit/SKILL.md` ke kolom **Instructions** (ganti `<NAMA_LENGKAP>`, `<NRP>`, dan `<3_DIGIT_NRP>` dengan data dirimu) → unggah ke-10 file di folder `references/` ke bagian **Knowledge**.
+- **ChatGPT (Custom GPT / Projects):** Buat Custom GPT atau Project baru → masukkan isi `SKILL.md` ke **Instructions** → unggah ke-10 file `references/` ke **Knowledge / Project Files**.
+- **Claude Web (Projects):** Buat Project baru → masukkan isi `SKILL.md` ke **Project Instructions** → unggah ke-10 file `references/` ke **Project Knowledge**.
 
 ---
 

@@ -25,7 +25,8 @@ Repository ini dirancang agar mahasiswa D4 Statistika Bisnis ITS dapat memasang 
 | **Regresi (`MetReg`) & Data Kategori (`PDK`)** | `references/regression-and-categorical.md` | OLS, Diagnostik IIDN, VIF, Cook's Distance, Stepwise/Best Subsets; Regresi Logistik Biner, Ordinal (Parallel Lines), Multinomial, Hosmer-Lemeshow, Odds Ratio, Evaluasi Multiclass |
 | **Multivariat & Peramalan Bisnis** | `references/multivariate-and-forecasting.md` | Normal Multivariat, Box's M, KMO/Bartlett, PCA, Factor Analysis, Cluster (Hierarki & K-Means), MANOVA, Diskriminan; Dekomposisi, SES/Holt/Holt-Winters, Box-Jenkins ARIMA/SARIMA, Ljung-Box, ARCH/GARCH |
 | **PKS, Produktivitas (`TPP`), PTSI & Rantai Pasok** | `references/industrial-quality-and-ops.md` | 7 QC Tools, Peta Kendali Variabel/Atribut, AnKapro ($C_p, C_{pk}, C_{pm}$ Non-Centering, Binomial/Poisson); OMAX, Work Sampling; EOQ/ROP, Aggregate Planning, MRP, KPI Supply Chain |
-| **Keuangan, MatKeu, Portofolio, Statof & Komstat/MBD** | `references/finance-portfolio-and-statof.md` | TVM, NPV/IRR, Obligasi, Forward/Futures, Options Binomial Tree; Markowitz, CAPM, APT; BPS (Demografi, IHK/Inflasi, TPT/TPAK, PDRB); R/Rmd, Excel VBA, ERD & SQL |
+| **Keuangan, MatKeu & Manajemen Portofolio** | `references/finance-and-portfolio.md` | TVM, Amortisasi, NPV/IRR, Obligasi, Forward/Futures, Options Binomial Tree; Markowitz GMVP/Max Sharpe, CAPM/SML, APT, Volatilitas |
+| **Statof (BPS), Komstat & Basis Data (`MBD`)** | `references/statof-komstat-and-mbd.md` | BPS (Demografi/Piramida, IHK/Inflasi, TPT/TPAK, PDRB); R/Rmd, Excel VBA, ERD/Normalisasi 1NF–3NF & SQL |
 | **Ekonometrika & Survival** | `references/econometrics-and-survival.md` | Dummy/Logit/Probit/Tobit, Koyck/Durbin/Almon, Panel (CEM/FEM/REM), Simultan (2SLS/3SLS), Spasial Anselin, Kaplan-Meier, Log-Rank, Parametrik, Cox PH, Recurrent Event, Competing Risks |
 | **ML, NLP & Proyek Analitik** | `references/ml-nlp-and-analytics.md` | Pre-processing teks, POS/NER, Analisis Sentimen, Markov, SVM/SVR, Tree/RF, ANN, Deep Learning (RNN/LSTM/CNN/DBN/DSN), CRISP-DM, Proposal–Pameran |
 | **Riset Sosial-Bisnis & Mutu** | `references/research-and-quality.md` | Kuesioner, Sampling, Validitas/Reliabilitas, 5R/Kaizen/Genba, ISO 9001:2015 (Klausa 4–10), SIPOC, SWOT, Manual Mutu/IK/Control Plan, Six Sigma DMAIC, Lean 7 Waste |
@@ -47,12 +48,13 @@ statbis-academic-kit/
             ├── bi-infographic-and-excel.md
             ├── econometrics-and-survival.md
             ├── experimental-design-and-sampling.md
-            ├── finance-portfolio-and-statof.md
+            ├── finance-and-portfolio.md
             ├── industrial-quality-and-ops.md
             ├── ml-nlp-and-analytics.md
             ├── multivariate-and-forecasting.md
             ├── regression-and-categorical.md
-            └── research-and-quality.md
+            ├── research-and-quality.md
+            └── statof-komstat-and-mbd.md
 ```
 
 ---
@@ -96,9 +98,9 @@ Ikuti pilihan di layar untuk memasang skill secara **Global** (aktif di semua fo
 
 Jika kamu tidak memakai *coding agent* di laptop, kamu tetap bisa menggunakan skill ini langsung di browser:
 
-- **Google Gemini (Gem):** Buka **Gem Manager** → **New Gem** → *copy-paste* isi `skills/statbis-academic-kit/SKILL.md` ke kolom **Instructions** (ganti `<NAMA_LENGKAP>`, `<NRP>`, dan `<3_DIGIT_NRP>` dengan data dirimu) → unggah ke-10 file di folder `references/` ke bagian **Knowledge**.
-- **ChatGPT (Custom GPT / Projects):** Buat Custom GPT atau Project baru → masukkan isi `SKILL.md` ke **Instructions** → unggah ke-10 file `references/` ke **Knowledge / Project Files**.
-- **Claude Web (Projects):** Buat Project baru → masukkan isi `SKILL.md` ke **Project Instructions** → unggah ke-10 file `references/` ke **Project Knowledge**.
+- **Google Gemini (Gem):** Buka **Gem Manager** → **New Gem** → *copy-paste* isi `skills/statbis-academic-kit/SKILL.md` ke kolom **Instructions** (ganti `<NAMA_LENGKAP>`, `<NRP>`, dan `<3_DIGIT_NRP>` dengan data dirimu) → unggah ke-11 file di folder `references/` ke bagian **Knowledge**.
+- **ChatGPT (Custom GPT / Projects):** Buat Custom GPT atau Project baru → masukkan isi `SKILL.md` ke **Instructions** → unggah ke-11 file `references/` ke **Knowledge / Project Files**.
+- **Claude Web (Projects):** Buat Project baru → masukkan isi `SKILL.md` ke **Project Instructions** → unggah ke-11 file `references/` ke **Project Knowledge**.
 
 ---
 

@@ -1,11 +1,11 @@
 ---
 name: statbis-academic-kit
-description: Standar akademik menyeluruh Program Studi D4 Statistika Bisnis ITS (Semester 1–6 + Asisten Dosen). Gunakan setiap kali mengerjakan tugas kuliah, praktikum, Lapsem/Lapres, makalah, Kuis/ETS/EAS, Final Project, olah data statistik/ekonometrika/survival/ML/NLP/mutu/riset, Excel formula-driven, Tableau/Power BI/RShiny/GeoDa, infografis A3, atau materi praktikum asdos.
+description: Standar akademik menyeluruh Program Studi D4 Statistika Bisnis ITS (Semester 1–6). Gunakan setiap kali mengerjakan tugas kuliah, praktikum, Lapsem/Lapres, makalah, Kuis/ETS/EAS, Final Project, olah data statistik/ekonometrika/survival/ML/NLP/mutu/riset, Excel formula-driven, Tableau/Power BI/RShiny/GeoDa, atau infografis A3.
 ---
 
-# Statbis Academic Kit — ITS Business Statistics (Sem 1–6 & Asdos)
+# Statbis Academic Kit — ITS Business Statistics (Sem 1–6)
 
-Standar kerja akademik untuk seluruh perkuliahan, praktikum, final project, dan tugas asisten dosen di Departemen Statistika Bisnis, Fakultas Vokasi ITS.
+Standar kerja akademik untuk seluruh perkuliahan, praktikum, dan final project di Departemen Statistika Bisnis, Fakultas Vokasi ITS.
 
 ## 0. Auto-Onboarding Identitas (Wajib Cek Saat Pertama Kali Dipakai)
 Sebelum mengerjakan tugas pertama kali, periksa apakah identitas di Bagian 1 masih berisi placeholder (`<NAMA_LENGKAP>`, `<NRP>`, atau `<3_DIGIT_NRP>`):
@@ -49,4 +49,3 @@ Muat **hanya** file referensi yang relevan dengan cabang pekerjaan saat ini — 
 - **Data Tidak Terstruktur (NLP/Text Mining), Pembelajaran Mesin, & Proyek Analitik (CRISP-DM)** (`Pre-processing teks`, `POS/NER`, `Sentimen`; `Markov`, `SVM/SVR`, `Tree/RF`, `ANN Backpropagation & RBF`, `Deep Learning RNN/LSTM/CNN/DBN/DSN`; `Proposal/Progress/Prototype/Pameran`) → baca [`references/ml-nlp-and-analytics.md`](references/ml-nlp-and-analytics.md).
 - **Metode Riset Sosial & Bisnis + Manajemen Mutu** (`Kuesioner`, `Sampling`, `Validitas/Reliabilitas`, `Laporan/Makalah Riset`; `5R/Kaizen/Genba`, `ISO 9001:2015 Klausa 4–10`, `SIPOC`, `SWOT`, `Manual Mutu/IK/Control Plan`, `Six Sigma DMAIC`, `Lean Six Sigma 7 Waste`) → baca [`references/research-and-quality.md`](references/research-and-quality.md).
 - **Excel Formula-Driven, BI Dashboards, & Web Infografis A3** (`Excel audit rumus`, `Tableau Public .hyper/.twbx`, `Power BI`, `RShiny + Leaflet`, `GeoDa`, `Infografis A3 -> PDF/PNG penuh`) → baca [`references/bi-infographic-and-excel.md`](references/bi-infographic-and-excel.md).
-- **Mode Asisten Dosen (Asdos)** (`WebPro`, `MBD`, template kode praktikum, modul/soal SQL, strict edit scope, rubrik penilaian) → baca [`references/asdos-mode.md`](references/asdos-mode.md).

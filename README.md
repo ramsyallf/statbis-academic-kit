@@ -1,6 +1,6 @@
 # Statbis Academic Kit — D4 Statistika Bisnis ITS
 
-Agent Skill standar akademik untuk seluruh perkuliahan, praktikum, Lapsem/Lapres, makalah, Kuis/ETS/EAS, Final Project, hingga tugas Asisten Dosen (Asdos) di **Program Studi D4 Statistika Bisnis — Fakultas Vokasi, Institut Teknologi Sepuluh Nopember (ITS)** (Semester 1–6).
+Agent Skill standar akademik untuk seluruh perkuliahan, praktikum, Lapsem/Lapres, makalah, Kuis/ETS/EAS, hingga Final Project di **Program Studi D4 Statistika Bisnis — Fakultas Vokasi, Institut Teknologi Sepuluh Nopember (ITS)** (Semester 1–6).
 
 Repository ini dirancang agar mahasiswa D4 Statistika Bisnis ITS dapat memasang skill ini di laptop masing-masing dan **otomatis mengkustomisasi Nama & NRP sendiri** melalui fitur *Auto-Onboarding* saat pertama kali dipakai.
 
@@ -25,7 +25,6 @@ Repository ini dirancang agar mahasiswa D4 Statistika Bisnis ITS dapat memasang 
 | **ML, NLP & Proyek Analitik** | `references/ml-nlp-and-analytics.md` | Pre-processing teks, POS/NER, Analisis Sentimen, Markov, SVM/SVR, Tree/RF, ANN, Deep Learning (RNN/LSTM/CNN/DBN/DSN), CRISP-DM, Proposal–Pameran |
 | **Riset Sosial-Bisnis & Mutu** | `references/research-and-quality.md` | Kuesioner, Sampling, Validitas/Reliabilitas, 5R/Kaizen/Genba, ISO 9001:2015 (Klausa 4–10), SIPOC, SWOT, Manual Mutu/IK/Control Plan, Six Sigma DMAIC, Lean 7 Waste |
 | **Excel, BI & Infografis A3** | `references/bi-infographic-and-excel.md` | Excel audit rumus live (0 error), Tableau Public (`.hyper`/anti-error), Power BI, RShiny + Leaflet (tanpa API key), GeoDa, Web Infografis A3 siap cetak PDF/PNG penuh |
-| **Mode Asisten Dosen (Asdos)** | `references/asdos-mode.md` | Praktikum WebPro, MBD, template codebase mahasiswa, soal SQL, rubrik penilaian, dan *strict edit scope* |
 
 ---
 
@@ -39,7 +38,6 @@ statbis-academic-kit/
     └── statbis-academic-kit/
         ├── SKILL.md
         └── references/
-            ├── asdos-mode.md
             ├── bi-infographic-and-excel.md
             ├── econometrics-and-survival.md
             ├── foundations-sem1-to-5.md
@@ -88,9 +86,9 @@ Ikuti pilihan di layar untuk memasang skill secara **Global** (aktif di semua fo
 
 Jika kamu tidak memakai *coding agent* di laptop, kamu tetap bisa menggunakan skill ini langsung di browser:
 
-- **Google Gemini (Gem):** Buka **Gem Manager** → **New Gem** → *copy-paste* isi `skills/statbis-academic-kit/SKILL.md` ke kolom **Instructions** (ganti `<NAMA_LENGKAP>`, `<NRP>`, dan `<3_DIGIT_NRP>` dengan data dirimu) → unggah ke-6 file di folder `references/` ke bagian **Knowledge**.
-- **ChatGPT (Custom GPT / Projects):** Buat Custom GPT atau Project baru → masukkan isi `SKILL.md` ke **Instructions** → unggah ke-6 file `references/` ke **Knowledge / Project Files**.
-- **Claude Web (Projects):** Buat Project baru → masukkan isi `SKILL.md` ke **Project Instructions** → unggah ke-6 file `references/` ke **Project Knowledge**.
+- **Google Gemini (Gem):** Buka **Gem Manager** → **New Gem** → *copy-paste* isi `skills/statbis-academic-kit/SKILL.md` ke kolom **Instructions** (ganti `<NAMA_LENGKAP>`, `<NRP>`, dan `<3_DIGIT_NRP>` dengan data dirimu) → unggah ke-5 file di folder `references/` ke bagian **Knowledge**.
+- **ChatGPT (Custom GPT / Projects):** Buat Custom GPT atau Project baru → masukkan isi `SKILL.md` ke **Instructions** → unggah ke-5 file `references/` ke **Knowledge / Project Files**.
+- **Claude Web (Projects):** Buat Project baru → masukkan isi `SKILL.md` ke **Project Instructions** → unggah ke-5 file `references/` ke **Project Knowledge**.
 
 ---
 
